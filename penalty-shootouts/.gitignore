@@ -1,0 +1,11 @@
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+outputs/*
+!outputs/README.md
