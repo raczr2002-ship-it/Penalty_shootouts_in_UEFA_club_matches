@@ -1,9 +1,6 @@
 # Penalty shootouts in UEFA club competitions
 
 R code for Csató, L., and Rácz, R. (2026). *When momentum beats skill: Penalty shootouts in UEFA club competitions*. 
-Data are read from CSV; results are saved as CSV and
-PNG files. The analysis, tests and reference-generation utilities use R only.
-No spreadsheet software is required.
 
 ## Data
 
